@@ -1,0 +1,363 @@
+{
+  "demoProfiles": [
+    {
+      "id": "O01",
+      "role": "owner",
+      "name": "Ayaan ",
+      "vehicleId": "V01"
+    },
+    {
+      "id": "A01",
+      "role": "admin",
+      "name": "Admin"
+    },
+    {
+      "id": "D01",
+      "role": "driver",
+      "name": "Hamza"
+    },
+    {
+      "id": "D02",
+      "role": "driver",
+      "name": "Bilal"
+    },
+    {
+      "id": "D03",
+      "role": "driver",
+      "name": "Usman "
+    },
+    {
+      "id": "D04",
+      "role": "driver",
+      "name": "Saad "
+    },
+    {
+      "id": "D05",
+      "role": "driver",
+      "name": "Ali "
+    },
+    {
+      "id": "D06",
+      "role": "driver",
+      "name": "Omar "
+    },
+    {
+      "id": "D07",
+      "role": "driver",
+      "name": "Zain "
+    },
+    {
+      "id": "D08",
+      "role": "driver",
+      "name": "Farhan "
+    },
+    {
+      "id": "D09",
+      "role": "driver",
+      "name": "Danish "
+    },
+    {
+      "id": "D10",
+      "role": "driver",
+      "name": "Imran "
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "V01",
+      "ownerId": "O01",
+      "name": "Toyota Corolla \u2022 Automatic"
+    },
+    {
+      "id": "V02",
+      "ownerId": "O01",
+      "name": "Honda City \u2022 Manual"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "D01",
+      "name": "Hamza Demo",
+      "area": "Gulberg",
+      "transmission": "Manual",
+      "experience": 3,
+      "availability": "Morning",
+      "approval": "Approved",
+      "rating": 4.3,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D02",
+      "name": "Bilal Demo",
+      "area": "DHA",
+      "transmission": "Automatic",
+      "experience": 4,
+      "availability": "Evening",
+      "approval": "Approved",
+      "rating": 4.4,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D03",
+      "name": "Usman Demo",
+      "area": "Johar Town",
+      "transmission": "Both",
+      "experience": 5,
+      "availability": "Morning and evening",
+      "approval": "Approved",
+      "rating": 4.5,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D04",
+      "name": "Saad Demo",
+      "area": "Model Town",
+      "transmission": "Manual",
+      "experience": 6,
+      "availability": "Morning",
+      "approval": "Approved",
+      "rating": 4.6,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D05",
+      "name": "Ali Demo",
+      "area": "Gulberg",
+      "transmission": "Automatic",
+      "experience": 7,
+      "availability": "Evening",
+      "approval": "Approved",
+      "rating": 4.7,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D06",
+      "name": "Omar Demo",
+      "area": "DHA",
+      "transmission": "Both",
+      "experience": 8,
+      "availability": "Morning and evening",
+      "approval": "Approved",
+      "rating": 4.3,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D07",
+      "name": "Zain Demo",
+      "area": "Johar Town",
+      "transmission": "Manual",
+      "experience": 3,
+      "availability": "Morning",
+      "approval": "Approved",
+      "rating": 4.4,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D08",
+      "name": "Farhan Demo",
+      "area": "Model Town",
+      "transmission": "Automatic",
+      "experience": 4,
+      "availability": "Evening",
+      "approval": "Pending",
+      "rating": 4.5,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D09",
+      "name": "Danish Demo",
+      "area": "Gulberg",
+      "transmission": "Both",
+      "experience": 5,
+      "availability": "Morning and evening",
+      "approval": "Pending",
+      "rating": 4.6,
+      "checklist": {
+        "identity": true,
+        "license": false,
+        "interview": true
+      },
+      "reason": ""
+    },
+    {
+      "id": "D10",
+      "name": "Imran Demo",
+      "area": "DHA",
+      "transmission": "Manual",
+      "experience": 6,
+      "availability": "Morning",
+      "approval": "Rejected",
+      "rating": 4.7,
+      "checklist": {
+        "identity": true,
+        "license": true,
+        "interview": false
+      },
+      "reason": "Sample interview incomplete"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "B001",
+      "ownerId": "O01",
+      "driverId": "D01",
+      "vehicle": "Honda City \u2022 Manual",
+      "pickup": "Sample pickup, Gulberg",
+      "date": "2027-01-11",
+      "time": "15:00",
+      "duration": 4,
+      "rate": 550,
+      "allowance": 300,
+      "total": 2500,
+      "status": "Requested",
+      "startNote": "",
+      "endNote": "",
+      "cashConfirmed": false,
+      "startedAt": "",
+      "endedAt": ""
+    },
+    {
+      "id": "B002",
+      "ownerId": "O01",
+      "driverId": "D01",
+      "vehicle": "Honda City \u2022 Manual",
+      "pickup": "Sample pickup, Gulberg",
+      "date": "2027-01-12",
+      "time": "15:00",
+      "duration": 2,
+      "rate": 550,
+      "allowance": 300,
+      "total": 1400,
+      "status": "Accepted",
+      "startNote": "",
+      "endNote": "",
+      "cashConfirmed": false,
+      "startedAt": "",
+      "endedAt": ""
+    },
+    {
+      "id": "B003",
+      "ownerId": "O01",
+      "driverId": "D01",
+      "vehicle": "Honda City \u2022 Manual",
+      "pickup": "Sample pickup, Gulberg",
+      "date": "2027-01-13",
+      "time": "15:00",
+      "duration": 3,
+      "rate": 550,
+      "allowance": 300,
+      "total": 1950,
+      "status": "In progress",
+      "startNote": "Fuel half; no visible damage (sample)",
+      "endNote": "",
+      "cashConfirmed": false,
+      "startedAt": "15:00",
+      "endedAt": ""
+    },
+    {
+      "id": "B004",
+      "ownerId": "O01",
+      "driverId": "D01",
+      "vehicle": "Honda City \u2022 Manual",
+      "pickup": "Sample pickup, Gulberg",
+      "date": "2027-01-14",
+      "time": "15:00",
+      "duration": 4,
+      "rate": 550,
+      "allowance": 300,
+      "total": 2500,
+      "status": "Completed",
+      "startNote": "Fuel half; no visible damage (sample)",
+      "endNote": "Vehicle returned (sample)",
+      "cashConfirmed": true,
+      "startedAt": "15:00",
+      "endedAt": "19:00"
+    },
+    {
+      "id": "B005",
+      "ownerId": "O01",
+      "driverId": "D02",
+      "vehicle": "Toyota Corolla \u2022 Automatic",
+      "pickup": "Sample pickup, DHA",
+      "date": "2027-01-15",
+      "time": "15:00",
+      "duration": 2,
+      "rate": 550,
+      "allowance": 300,
+      "total": 1400,
+      "status": "Cancelled",
+      "startNote": "",
+      "endNote": "",
+      "cashConfirmed": false,
+      "startedAt": "",
+      "endedAt": ""
+    },
+    {
+      "id": "B006",
+      "ownerId": "O01",
+      "driverId": "D01",
+      "vehicle": "Honda City \u2022 Manual",
+      "pickup": "Sample pickup, Gulberg",
+      "date": "2027-01-16",
+      "time": "15:00",
+      "duration": 2,
+      "rate": 550,
+      "allowance": 300,
+      "total": 1400,
+      "status": "Declined",
+      "startNote": "",
+      "endNote": "",
+      "cashConfirmed": false,
+      "startedAt": "",
+      "endedAt": ""
+    }
+  ],
+  "feedback": [
+    {
+      "id": "F01",
+      "bookingId": "B004",
+      "type": "issue",
+      "note": "Sample note: pickup instructions were unclear."
+    }
+  ]
+}
